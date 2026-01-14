@@ -1,0 +1,51 @@
+      
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SESSION07_BTVN07</title>
+    <link rel="stylesheet" href="BAITAP7.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Biểu Mẫu Feedback Phòng Khám Nha Khoa</h1>
+        <form class="feedback-form">
+            <div class="form-group">
+                <label for="name">Họ và tên</label>
+                <input type="text" id="name" name="name" placeholder="Nhập họ tên" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="example@gmail.com" required>
+            </div>
+            <div class="form-group">
+                <label for="service">Dịch vụ đã sử dụng</label>
+                <select id="service" name="service" required>
+                    <option value="">Khám răng tổng quát</option>
+                    <option value="cleaning">Vệ sinh răng</option>
+                    <option value="filling">Trám răng</option>
+                    <option value="extraction">Nhổ răng</option>
+                    <option value="braces">Niềng răng</option>
+                    <option value="whitening">Tẩy trắng răng</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="satisfaction">Mức độ hài lòng</label>
+                <select id="satisfaction" name="satisfaction" required>
+                    <option value="">Rất hài lòng</option>
+                    <option value="satisfied">Hài lòng</option>
+                    <option value="neutral">Bình thường</option>
+                    <option value="dissatisfied">Chưa hài lòng</option>
+                    <option value="very_dissatisfied">Rất chưa hài lòng</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="feedback">Nội dung phản hồi</label>
+                <textarea id="feedback" name="feedback" placeholder="Hãy cho chúng tôi biết cảm nhận của bạn..." rows="6"></textarea>
+            </div>
+            <button type="submit" class="btn-submit">Gửi feedback</button>
+        </form>
+    </div>
+</body>
+</html>
